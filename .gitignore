@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / generated dependencies
+node_modules/
+
+# Literature assistant outputs
+literature_assistant_output/
+
+# Local PDF/PPT/image exports and previews
+pdf*_page_exports/
+pdf*_contact_sheets/
+ppt_slide_exports/
+ppt_contact_sheets/
+_ppt_preview*/
+_visual_*_preview/
+_adult_visual_context_preview/
+
+# Vendored local extraction packages; reinstall with requirements.txt when needed
+_vendor_pypdf/
+
+# Large or local research/library assets
+*.pdf
+*.pptx
+*.xlsx
+*.xls
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+
+# Office lock files and OS noise
+~$*
+.DS_Store
+Thumbs.db
