@@ -23,6 +23,12 @@ _adult_visual_context_preview/
 _vendor_pypdf/
 
 # Large or local research/library assets
+*.bib
+*.ris
+*.json
+*.txt
+*.md
+*.ps1
 *.pdf
 *.pptx
 *.xlsx
@@ -32,6 +38,10 @@ _vendor_pypdf/
 *.jpeg
 *.tif
 *.tiff
+
+# Keep project documentation tracked
+!README.md
+!docs/**/*.md
 
 # Office lock files and OS noise
 ~$*
