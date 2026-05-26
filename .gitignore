@@ -42,6 +42,24 @@ _vendor_pypdf/
 # Keep project documentation tracked
 !README.md
 !docs/**/*.md
+!04_文献检索助手_程序与输出/README.md
+!04_文献检索助手_程序与输出/*.md
+!04_文献检索助手_程序与输出/requirements.txt
+!04_文献检索助手_程序与输出/package_research_assistant.ps1
+!04_文献检索助手_程序与输出/ResearchAssistant_Portable/*.bat
+
+# Research assistant generated/runtime folders
+03_视觉光遗传与BCI课题/
+05_CSV文献整理与清单/
+06_缓存与临时文件/
+04_文献检索助手_程序与输出/literature_assistant_output*/
+04_文献检索助手_程序与输出/literature_assistant_web_output/
+04_文献检索助手_程序与输出/node_modules/
+04_文献检索助手_程序与输出/_vendor_pypdf/
+04_文献检索助手_程序与输出/_vendor_pptx/
+04_文献检索助手_程序与输出/ResearchAssistant_Portable/
+04_文献检索助手_程序与输出/*.zip
+04_文献检索助手_程序与输出/*.log
 
 # Office lock files and OS noise
 ~$*
