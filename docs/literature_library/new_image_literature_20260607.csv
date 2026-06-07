@@ -1,0 +1,41 @@
+﻿Source image,Status,Matched title,Category,Notes
+00580e9731781f392af073865a6657a8.jpg,confirmed_unique,Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks,05 计算建模与机器学习,title page
+0078aff02564a0ddbdcaa61f50e1d850.jpg,confirmed_unique,The contrast sensitivity of human colour vision to red-green and blue-yellow chromatic gratings,04 V1-V2-V4视觉表征与层级机制,title page
+0a43701d57f7e17b0cab649ea67c63c3.jpg,confirmed_unique,Iso-orientation bias of layer 2/3 connections,03 光遗传与光学脑机接口,preprint title page
+115bd35e108e0143bfb61d6edba41904.jpg,confirmed_unique,Bayesian Nonparametric Models,07 基础视觉神经科学与参考书,chapter/tutorial page
+172b81369f1fada54cca3920b1cf11ae.jpg,confirmed_unique,Development and Organization of Ocular Dominance Bands in Primary Visual Cortex of the Sable Ferret,07 基础视觉神经科学与参考书,title page
+182e227dd54be6e92608d44528761c91.jpg,needs_review,Unidentified body/figure page,08 本地散落文献,not a clear title page
+1efad0b7a42f690bac7fb00d54e9bc21.jpg,duplicate_or_body_page,ChR2 / optogenetic activation body page,03 光遗传与光学脑机接口,likely related to existing optogenetics paper; title not visible
+231b96b931d9ec5b11212c513ec8a6d2.jpg,confirmed_unique,V1T: large-scale mouse V1 response prediction using a Vision Transformer,05 计算建模与机器学习,title page
+2456a1d75201c4997f05b90bc13596d9.jpg,duplicate_or_body_page,ChR2 / localized activation body page,03 光遗传与光学脑机接口,title not visible
+259b9c50cea16ff3716fa5665970111b.jpg,duplicate_or_body_page,Human peripheral spatial resolution body page,04 V1-V2-V4视觉表征与层级机制,likely page from Anderson/Mullen/Hess 1991
+2e94d89785530b899545242d7b1a768f.jpg,confirmed_unique,Evolving the olfactory system with machine learning,05 计算建模与机器学习,title page; lower page also shows Billeh 2020 stack
+30ce68aa83d34e8169a754661228bc7f.jpg,duplicate_or_body_page,V1T / model workflow body page,05 计算建模与机器学习,title not visible
+36be9686d984dc76c8e9afa96c084f05.jpg,confirmed_unique,The Human Connectome Project 7 Tesla retinotopy dataset,04 V1-V2-V4视觉表征与层级机制,title page
+3ea4915421f8726963179eb81c6f60e4.jpg,needs_review,Ideal observer / psychophysics body page,08 本地散落文献,not a clear title page
+428c682afaa4c7bda5665f1214a861e9.jpg,duplicate_or_body_page,Ganglion cell receptive field density appendix/model page,04 V1-V2-V4视觉表征与层级机制,likely related to retina topography papers
+43fc56568a1405fe254c015b59b9e92c.jpg,confirmed_unique,Learning Spatiotemporal Features with 3D Convolutional Networks,05 计算建模与机器学习,title page
+483f46c45d6c1e39a292b2549754ada1.jpg,confirmed_unique,A model of ganglion cell topography in the retina of the monkey and the application to sensory cortical scaling,04 V1-V2-V4视觉表征与层级机制,title page
+4d880189e9440fa464ff4454efcd4928.jpg,confirmed_unique,Optogenetic Assessment of Horizontal Interactions in Primary Visual Cortex,03 光遗传与光学脑机接口,"title page, upside down"
+4e509e4f83083190ee4ea863f8ab3235.jpg,confirmed_unique,Parallel Pathways for Spectral Coding in Primate Retina,04 V1-V2-V4视觉表征与层级机制,title page
+66973a82dfb0b19594bf4bb12543dcad.jpg,confirmed_unique,Matrix Calculus: Derivation and Simple Application,07 基础视觉神经科学与参考书,technical note title page
+6ca750366b4362237f220af4e6f65bf4.jpg,duplicate_or_body_page,Color contrast sensitivity body page,04 V1-V2-V4视觉表征与层级机制,title not visible
+703dca781e56caa502057ad8d276c4a9.jpg,confirmed_unique,"Color, contrast sensitivity, and the cone mosaic",04 V1-V2-V4视觉表征与层级机制,"title page, upside down"
+7c653247d656cab1000cc5b7ed9421da.jpg,needs_review,Retina / contrast model figure page,08 本地散落文献,not a clear title page
+85dc5d770120f96cae2259b069c0fc95.jpg,confirmed_unique,Human peripheral spatial resolution for achromatic and chromatic stimuli,04 V1-V2-V4视觉表征与层级机制,title page
+87b7b9829284112ba948f3d77c9f92.jpg,duplicate_or_body_page,Reference page from color vision paper,04 V1-V2-V4视觉表征与层级机制,references only
+8f0ba888ecab6e33d081aa955a4602a9.jpg,duplicate_or_body_page,Optogenetic Assessment body page,03 光遗传与光学脑机接口,same theme as Huang et al. 2014
+91a7652c6ab6d8a9cf82614a9bc91018.jpg,confirmed_unique,Efficiency in detection of isoluminant and isochromatic interference fringes,04 V1-V2-V4视觉表征与层级机制,title page
+91e157013c53285b2c01e3376dff3c31.jpg,confirmed_unique,The machinery of colour vision,04 V1-V2-V4视觉表征与层级机制,review title page
+9fcc7d573542c17e968fd21ff9f0408e.jpg,duplicate_or_body_page,Ideal observer / color psychophysics body page,04 V1-V2-V4视觉表征与层级机制,title not visible
+af0a7a5581b184a7f8f36bf5c03769a0.jpg,duplicate_or_body_page,Visual acuity / contrast sensitivity methods page,04 V1-V2-V4视觉表征与层级机制,title not visible
+c017a8c9af0a1ff242cf6356f65c263a.jpg,duplicate_or_body_page,Color vision contrast body page,04 V1-V2-V4视觉表征与层级机制,title not visible
+c26f0499abece91f96b0f78282003265.jpg,duplicate_or_body_page,Retinal ganglion/cone ratio body page,04 V1-V2-V4视觉表征与层级机制,title not visible
+cbf15ce0d8fb73c38bf03f889b062702.jpg,needs_review,Visual field/retinotopy body page,08 本地散落文献,not a clear title page
+d41ee9cc65ad4d3512346b486f494c90.jpg,confirmed_unique,The length of Henle fibers in the human retina and a model of ganglion receptive field density in the visual field,04 V1-V2-V4视觉表征与层级机制,title page
+db08c2141f9ebb6aef440ae325d2bdb9.jpg,duplicate_or_body_page,Efficiency in detection of isoluminant and isochromatic interference fringes,04 V1-V2-V4视觉表征与层级机制,duplicate title page
+e653b9ab95c61c380d932bf896dbe5cf.jpg,confirmed_unique,Optimal placement of high-channel visual prostheses in human retinotopic visual cortex,01 核心视觉脑机接口,title page
+ebf1946f5a52285a1c431bac35f464d2.jpg,confirmed_unique,Multiple loci for foveolar vision in macaque monkey visual cortex,04 V1-V2-V4视觉表征与层级机制,"title page, upside down"
+f0d07d1ed2153a534fdb666d5521b974.jpg,confirmed_unique,"Perceptual hue, lightness, and chroma are represented in a multidimensional functional anatomical map in macaque V1",04 V1-V2-V4视觉表征与层级机制,title page
+fa655b523f441ee76682f660db8fcce7.jpg,confirmed_unique,The Reentry Hypothesis,07 基础视觉神经科学与参考书,title page
+ff735fbef364e33b616f2580cfc9f373.jpg,mixed_stack,Stack image: Billeh 2020; Chen 2022; Finn 2017,05 计算建模与机器学习,multiple visible title pages in one photo

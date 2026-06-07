@@ -18,10 +18,13 @@ $CoreFiles = @(
     "literature_assistant.py",
     "research_assistant_plus.py",
     "research_assistant_web.py",
+    "start_research_assistant.bat",
     "requirements.txt",
+    "README.md",
     "ResearchAssistant_PersonDiscovery_使用说明.md",
     "ResearchAssistant_联网与前端升级说明.md",
-    "ResearchAssistant_迁移部署指南.md"
+    "ResearchAssistant_迁移部署指南.md",
+    "ResearchAssistant_用户使用手册_20260607.md"
 )
 
 foreach ($file in $CoreFiles) {
@@ -40,16 +43,20 @@ foreach ($dir in @("_vendor_pypdf", "_vendor_pptx")) {
 
 $Launcher = @'
 @echo off
-cd /d %~dp0
-py research_assistant_web.py --root . --out literature_assistant_web_output --port 8765
+setlocal
+cd /d "%~dp0"
+echo Opening http://127.0.0.1:8765
+start "" "http://127.0.0.1:8765"
+py "%~dp0research_assistant_web.py" --root "%~dp0" --out "%~dp0literature_assistant_web_output" --port 8765
 pause
 '@
 Set-Content -LiteralPath (Join-Path $PackageDir "start_research_assistant.bat") -Value $Launcher -Encoding ASCII
 
 $Example = @'
 @echo off
-cd /d %~dp0
-py research_assistant_plus.py --root . --out literature_assistant_output_plus --query "V1 V2 V4 visual cortex optogenetic BCI shape color motion" --top-people 12 --ppt
+setlocal
+cd /d "%~dp0"
+py "%~dp0research_assistant_plus.py" --root "%~dp0" --out "%~dp0literature_assistant_output_plus" --query "V1 V2 V4 visual cortex optogenetic BCI shape color motion color vision" --top-people 12 --ppt
 pause
 '@
 Set-Content -LiteralPath (Join-Path $PackageDir "run_example_offline.bat") -Value $Example -Encoding ASCII

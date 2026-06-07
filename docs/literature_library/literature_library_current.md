@@ -1,0 +1,368 @@
+# 视觉光遗传与BCI相关文献库
+
+更新时间：2026-06-07
+
+这份清单整合了旧的分类文献库和 `文献阅读_6/文献库` 中 40 张新截图识别出的文献。CSV 版适合导入 Excel、Zotero 或后续文献助手；Markdown 版适合快速浏览。
+
+## 01 核心视觉脑机接口：皮层写入、形状/字母/磷光点知觉
+
+- **dagnino-et-al-2015-microstimulation-of-area-v4-has-little-effect-on-spatial-attention-and-on-perception-of-phosphenes(1)** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Simulation of a phosphene-based visual field: visual acuity in a pixelized vision system** (1992)
+  - Authors/Venue: Cha, Kichul; Horch, Kenneth; Normann, Richard A.; Annals of biomedical engineering DOI: 10.1007/BF02368135
+  - Why relevant: 早期磷光点视野仿真，用来理解点阵密度、像素化视野和视觉敏锐度之间的关系。
+- **New methods devised specify the size and color of the spots monkeys see when striate cortex (area V1) is electrically stimulated** (2011)
+  - Authors/Venue: Schiller, Peter H.; Slocum, Warren M.; Kwak, Michelle C.; Kendall, Geoffrey L.; Tehovnik, Edward J.; Proceedings of the National Academy of Sciences DOI: 10.1073/pnas.1108337108 | https://pnas.org/doi/full/10.1073/pnas.1108337108
+  - Why relevant: 猕猴V1电刺激诱发光点大小和颜色的经典工作，可作为“写入视觉元素”的早期参照。
+- **Dynamic Stimulation of Visual Cortex Produces Form Vision in Sighted and Blind Humans** (2020)
+  - Authors/Venue: Beauchamp, Michael S.; Oswalt, Denise; Sun, Ping; Foster, Brett L.; Magnotti, John F.; Niketeghad, Soroush; Pouratian, Nader; Bosking, William H.; Yoshor, Daniel; Cell DOI: 10.1016/j.cell.2020.04.033 | https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7331799/
+  - Why relevant: 动态扫描式刺激在人类视觉皮层产生字母/形状知觉，提示时序轨迹比静态点阵更自然。
+- **Shape perception via a high-channel-count neuroprosthesis in monkey visual cortex** (2020)
+  - Authors/Venue: Chen, Xing; Wang, Feng; Fernandez, Eduardo; Roelfsema, Pieter R.; Science DOI: 10.1126/science.abd7435 | https://www.science.org/doi/10.1126/science.abd7435
+  - Why relevant: 猕猴视觉皮层高通道电刺激诱发形状知觉，是“形状刺激+行为报告”的核心参照。
+- **Visual percepts evoked with an intracortical 96-channel microelectrode array inserted in human occipital cortex** (2021)
+  - Authors/Venue: Fernández, Eduardo; Alfaro, Arantxa; Soto-Sánchez, Cristina; Gonzalez-Lopez, Pablo; Lozano, Antonio M.; Peña, Sebastian; Grima, Maria Dolores; Rodil, Alfonso; Gómez, Bernardeta; Chen, Xing; Roelfsema, Pieter R.; Rolston, John D.; Davis, Tyler S.; Normann, Richard A.; The Journal of Clinical Investigation DOI: 10.1172/JCI151331 | https://www.jci.org/articles/view/151331
+  - Why relevant: 人类枕叶皮层微电极阵列诱发视觉感知，适合比较电刺激与光刺激的分辨率和主观报告。
+- **Optimal placement of high-channel visual prostheses in human retinotopic visual cortex** (2025)
+  - Authors/Venue: Niklas H. van Hoof; Merve Dogan; Chen Chen; Omid A. Khosravi; Pieter R. Roelfsema; Journal of Neural Engineering DOI: 10.1088/1741-2552/adaeef | https://doi.org/10.1088/1741-2552/adaeef
+  - Why relevant: 高通道视觉皮层假体的电极布局与retinotopic cortex优化，非常贴近视觉BCI、形状写入和刺激位点选择。
+
+## 02 视觉假体与临床恢复：视网膜/皮层/治疗路线
+
+- **Beyond retinotopy: exploiting native visual representations in cortical neuroprostheses for vision loss remediation** ()
+  - Authors/Venue: Baroni, Luca; Picek, Martin; Patel, Saumil; Tolias, Andreas S; Antolik, Jan;  DOI: 10.1101/2025.11.03.684808
+  - Why relevant: 强调不只按视网膜拓扑写入，而要利用皮层原生视觉表征，和V2/V4高级表征写入很相关。
+- **MindSight: A Bio-Inspired Neural Architecture for Visual Restoration via Cortical Electrical Stimulation** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Perceptual learning in a non-human primate model of artificial vision** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Partial recovery of visual function in a blind patient after optogenetic therapy** (2021)
+  - Authors/Venue: Sahel, José-Alain; Boulanger-Scemama, Elise; Pagot, Chloé; Arleo, Angelo; Galluppi, Francesco; Martel, Joseph N.; Esposti, Simona Degli; Delaux, Alexandre; De Saint Aubert, Jean-Baptiste; De Montleau, Caroline; Gutman, Emmanuel; Audo, Isabelle; Duebel, Jens; Picaud, Serge; Dalkara, Deniz; Blouin, Laure; Taiel, Magali; Roska, Botond; Nature Medicine DOI: 10.1038/s41591-021-01351-4 | https://www.nature.com/articles/s41591-021-01351-4
+  - Why relevant: Sahel团队视网膜光遗传临床恢复案例，说明光遗传视觉修复已经走向临床。
+- **Advances in visual prostheses: engineering and biological challenges** (2022)
+  - Authors/Venue: Borda, Eleonora; Ghezzi, Diego; Progress in Biomedical Engineering DOI: 10.1088/2516-1091/ac812c | https://dx.doi.org/10.1088/2516-1091/ac812c
+  - Why relevant: 视觉假体工程和生物学挑战综述，适合做领域背景页。
+- **Quantifying Visual Acuity for Pre-Clinical Testing of Visual Prostheses** (2022)
+  - Authors/Venue: Spencer, Martin; Kameneva, Tatiana; Grayden, David B.; Burkitt, Anthony N.; Meffin, Hamish;  DOI: 10.1101/2022.05.16.492214 | https://www.biorxiv.org/content/10.1101/2022.05.16.492214v1
+  - Why relevant: 视觉假体动物实验中如何量化视觉敏锐度，对行为指标设计有参考价值。
+- **A thin-film optogenetic visual prosthesis** (2023)
+  - Authors/Venue: Knudsen, Eric B; Zappitelli, Kara; Brown, Jennifer; Reeder, Jonathan; Smith, Kevin Sean; Rostov, Marat; Choi, Jaebin; Rochford, Amy; Slager, Nate; Miura, Satoru K; Rodgers, Kyle; Reed, Ansel; Lewis Israeli, Yonatan R; Shiraga, Seton; Seo, Kyung Jin; Wolin, Corey; Dawson, Paul; Eltaeb, Mohamed; Dasgupta, Arvind; Rothman, Max; Yoon, Eugene; Chong, Paul; Charles, Seleipiri; Stewart, Jay M.; Silva, Ruwan A; Kim, Tyson; Kong, Yifan; Mardinly, Alan R; Hodak, Max;  DOI: 10.1101/2023.01.31.526482 | http://biorxiv.org/lookup/doi/10.1101/2023.01.31.526482
+  - Why relevant: 薄膜光遗传视觉假体，适合比较器件、表达、光刺激和视觉恢复策略。
+- **Tellurium nanowire retinal nanoprosthesis improves vision in models of blindness** (2025)
+  - Authors/Venue: Wang, Shuiyuan; Jiang, Chengyong; Yu, Yiye; Zhang, Zhenhan; Quhe, Ruge; Yang, Ruyi; Tian, Yufei; Chen, Xindong; Fan, Wenqiang; Niu, Yinge; Yan, Biao; Jiang, Chunhui; Wang, Yang; Wang, Zhen; Liu, Chunsen; Hu, Weida; Zhang, Jiayi; Zhou, Peng; Science DOI: 10.1126/science.adu2987 | https://www.science.org/doi/10.1126/science.adu2987
+  - Why relevant: 视网膜纳米假体路线，和皮层写入不同，但可作为视觉修复技术谱系对照。
+
+## 03 光遗传与光学脑机接口：opsin、光刺激平台、光控行为
+
+- **Cai 等 - 2023 - Mesoscale functional connectivity in macaque visual areas** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Chernov 等 - 2018 - Functionally specific optogenetic modulation in primate visual cortex** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Functionally specific optogenetic modulation in primate visual cortex** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Griggs-2026-A large-scale optogenetic neurophy** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Identification and application of cell-type-specific enhancers for the macaque brain** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Long-term all-optical interrogation of cortical neurons in awake-behaving nonhuman primates** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Neuropixels Opto: Combining high-resolution electrophysiology and optogenetics** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Saccadic eye movements evoked by optogenetic activation of primate V1** (2012)
+  - Authors/Venue: Jazayeri, Mehrdad; Lindbloom-Brown, Zachary; Horwitz, Gregory D; Nature Neuroscience DOI: 10.1038/nn.3210 | https://www.nature.com/articles/nn.3210
+  - Why relevant: 灵长类V1光遗传激活诱发眼动，说明光刺激可以驱动视觉相关行为输出。
+- **Optogenetic Assessment of Horizontal Interactions in Primary Visual Cortex** (2014)
+  - Authors/Venue: Xiaoying Huang; Yishai M. Elyada; William H. Bosking; David Fitzpatrick; Journal of Neuroscience DOI: 10.1523/JNEUROSCI.4116-13.2014 | https://pmc.ncbi.nlm.nih.gov/articles/PMC3972723/
+  - Why relevant: 用空间图案化光遗传刺激研究V1水平连接，是你们设计图案化光刺激和解释局部-远程招募的核心背景文献。
+- **Assessment of optogenetically-driven strategies for prosthetic restoration of cortical vision in large-scale neural simulation of V1** (2021)
+  - Authors/Venue: Antolik, Jan; Sabatier, Quentin; Galle, Charlie; Frégnac, Yves; Benosman, Ryad; Scientific Reports DOI: 10.1038/s41598-021-88960-8 | https://www.nature.com/articles/s41598-021-88960-8
+  - Why relevant: 用大规模V1仿真评估光遗传视觉恢复策略，是光刺激参数设计的重要计算参照。
+- **Optogenetic activation of visual thalamus generates artificial visual percepts** (2023)
+  - Authors/Venue: Wang, Jing; Azimi, Hamid; Zhao, Yilei; Kaeser, Melanie; Vaca Sánchez, Pilar; Vazquez-Guardado, Abraham; Rogers, John A; Harvey, Michael; Rainer, Gregor; eLife DOI: 10.7554/eLife.90431 | https://doi.org/10.7554/eLife.90431
+  - Why relevant: 光遗传激活视觉丘脑产生人工视觉知觉，说明视觉通路上游节点也可作为写入入口。
+- **The future of brain–machine interfaces is optical** (2023)
+  - Authors/Venue: Ersaro, Nathan Tessema; Yalcin, Cem; Muller, Rikky; Nature Electronics DOI: 10.1038/s41928-023-00926-y | https://www.nature.com/articles/s41928-023-00926-y
+  - Why relevant: 光学BMI观点/展望，适合作为光学脑机接口的领域定位。
+- **Optogenetic Brain–Computer Interfaces** (2024)
+  - Authors/Venue: Tang, Feifang; Yan, Feiyang; Zhong, Yushan; Li, Jinqian; Gong, Hui; Li, Xiangning; Bioengineering DOI: 10.3390/bioengineering11080821 | https://www.mdpi.com/2306-5354/11/8/821
+  - Why relevant: 光遗传BCI综述，可作为“为什么光学接口有优势”的综述入口。
+- **Iso-orientation bias of layer 2/3 connections: the unifying mechanism of spontaneous, visually and optogenetically driven V1 dynamics** (2024/2025)
+  - Authors/Venue: Tibor Rozsa; Remy Cagnol; Jan Antolik; bioRxiv preprint | https://sciencecast.org/casts/ak173u0x4mil
+  - Why relevant: 直接连接L2/3横向连接、方向选择性、视觉诱发活动和图案化光刺激，是解释V1光刺激传播与iso-orientation招募的理论模型。
+- **A mesoscale optogenetics system for precise and robust stimulation of the primate cortex** (2026)
+  - Authors/Venue: Li, Hao; Lu, Dengyu; Liao, Haiou; Zhang, Jiaqi; Tang, Jing; He, Fang; Li, Ling; Zhang, Yuzhen; Leng, Xiangqing; Li, Chengyu; Poo, Mu-ming; Liu, Zhen; Neuron DOI: 10.1016/j.neuron.2025.12.001 | https://linkinghub.elsevier.com/retrieve/pii/S0896627325009286
+  - Why relevant: 灵长类皮层中尺度光遗传刺激系统，和你们计划做猕猴V1/V2/V4光刺激高度相关。
+
+## 04 V1-V2-V4视觉表征与层级机制：颜色、形状、皮层图谱
+
+- **688136v1.full** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **A vision prosthesis based on electrical stimulation of the primary visual cortex using epicortical microelectrodes** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Bosking.Percepts evoked by multi-electrode stimulation of human visual cortex** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Compact deep neural network models of the visual cortex** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Computational Colour Science Using MATLAB** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Cortical layer-specific critical dynamics triggering perception** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Emergent reliability in sensory cortical coding and inter-area communication** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Functional organization for color and orientation in macaque V4** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Functionally specific and sparse domain-based micro-networks in monkey V1 and V2** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Hu和Roe - 2022 - Functionally specific and sparse domain-based micro-networks in monkey V1 and V2** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Large-scale calcium imaging reveals a systematic V4 map for encoding natural scenes** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Multiple loci for foveolar vision in macaque monkey visual cortex** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Najafian 等 - 2022 - A theory of cortical map formation in the visual b** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Perceptography unveils the causal contribution of inferior temporal cortex to visual perception** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Schira et al. - 2010 - Modeling Magnification and Anisotropy in the Primate Foveal Confluence** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Spatial and temporal characteristics of V1 microstimulation during chronic implantation of a microelectrode array in a behaving macaque** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **The logic of recurrent circuits in the primary visual cortex** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **V4 Adams et al. - 2007 - Complete Pattern of Ocular Dominance Columns in Human Primary Visual Cortex** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **V4 Kremkow 和 Alonso - 2018 - Thalamocortical Circuits and Functional Architectu** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **VFori color** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **elife-68393-v2** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **卢策吾 生成本v11** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **The contrast sensitivity of human colour vision to red-green and blue-yellow chromatic gratings** (1985)
+  - Authors/Venue: Kathy T. Mullen; Journal of Physiology DOI: 10.1113/jphysiol.1985.sp015591 | https://pubmed.ncbi.nlm.nih.gov/3999044/
+  - Why relevant: 颜色视觉心理物理经典文献，提供红-绿、蓝-黄通道的空间频率/对比敏感度基线，可用于设计V4颜色刺激参数。
+- **Human peripheral spatial resolution for achromatic and chromatic stimuli: limits imposed by optical and retinal factors** (1991)
+  - Authors/Venue: Stephen J. Anderson; Kathy T. Mullen; Robert F. Hess; Journal of Physiology DOI: 10.1113/jphysiol.1991.sp018781 | https://doi.org/10.1113/jphysiol.1991.sp018781
+  - Why relevant: 中心-外周视觉分辨率、色觉/亮度刺激空间分辨率限制的经典心理物理文献，可辅助选择刺激大小、偏心度和颜色条件。
+- **Color, contrast sensitivity, and the cone mosaic** (1993)
+  - Authors/Venue: David R. Williams; David H. Brainard; Michael J. McMahon; Ivan Navarro; Proceedings of the National Academy of Sciences DOI: 10.1073/pnas.90.21.9770 | https://pmc.ncbi.nlm.nih.gov/articles/PMC47655/
+  - Why relevant: 连接颜色对比敏感度与视锥采样/锥体马赛克，为颜色刺激设计和视网膜限制因素提供基础。
+- **Efficiency in detection of isoluminant and isochromatic interference fringes** (1993)
+  - Authors/Venue: Nobutoshi Sekiguchi; David R. Williams; David H. Brainard; Journal of the Optical Society of America A DOI: 10.1364/JOSAA.10.002118 | https://opg.optica.org/josaa/abstract.cfm?uri=josaa-10-10-2118
+  - Why relevant: 隔离亮度/等亮颜色刺激并分析理想观察者效率，有助于设计V4颜色任务时控制亮度伪影。
+- **A model of ganglion cell topography in the retina of the monkey and the application to sensory cortical scaling** (1996)
+  - Authors/Venue: P. Azzopardi; A. Cowey; Neuroscience
+  - Why relevant: 视网膜神经节细胞拓扑和皮层放大因子模型，可为V1/V4刺激点位、视野位置和皮层距离换算提供背景。
+- **Parallel Pathways for Spectral Coding in Primate Retina** (2000)
+  - Authors/Venue: Dennis M. Dacey; Annual Review of Neuroscience | https://daceyretinalab.org/publications/landing/
+  - Why relevant: 灵长类视网膜光谱编码并行通路综述，适合连接视网膜颜色机制、V1颜色输入和V4颜色表征。
+- **Complete Pattern of Ocular Dominance Columns in Human Primary Visual Cortex** (2007)
+  - Authors/Venue: Adams, Daniel L.; Sincich, Lawrence C.; Horton, Jonathan C.; The Journal of Neuroscience DOI: 10.1523/JNEUROSCI.2923-07.2007 | https://www.jneurosci.org/lookup/doi/10.1523/JNEUROSCI.2923-07.2007
+  - Why relevant: 人类V1眼优势柱完整图谱，作为皮层功能地图经典例子。
+- **The length of Henle fibers in the human retina and a model of ganglion receptive field density in the visual field** (2007)
+  - Authors/Venue: Neville Drasdo; C. A. Millican; C. L. Katholi; C. A. Curcio; Vision Research DOI: 10.1016/j.visres.2007.01.007 | https://doi.org/10.1016/j.visres.2007.01.007
+  - Why relevant: 提供人类视网膜到视野的神经节细胞/感受野密度模型，可作为retinotopy、皮层放大和视觉假体布局的基础参数文献。
+- **The machinery of colour vision** (2007)
+  - Authors/Venue: Samuel G. Solomon; Peter Lennie; Nature Reviews Neuroscience DOI: 10.1038/nrn2094 | https://doi.org/10.1038/nrn2094
+  - Why relevant: 颜色视觉机制综述，适合作为V4颜色表征、cone-opponent通路和皮层颜色加工的入门综述。
+- **Thalamocortical Circuits and Functional Architecture** (2018)
+  - Authors/Venue: Kremkow, Jens; Alonso, Jose-Manuel; Annual Review of Vision Science DOI: 10.1146/annurev-vision-091517-034122 | https://www.annualreviews.org/doi/10.1146/annurev-vision-091517-034122
+  - Why relevant: 丘脑-皮层环路与功能架构综述，帮助把V1/V2/V4放进更大视觉通路中。
+- **The Human Connectome Project 7 Tesla retinotopy dataset: Description and population receptive field analysis** (2018)
+  - Authors/Venue: Noah C. Benson; Keith V. Jamison; Michael J. Arcaro; An T. Vu; Matthew F. Glasser; Timothy S. Coalson; David C. Van Essen; Essa Yacoub; Kamil Ugurbil; Jonathan Winawer; Kendrick Kay; Journal of Vision DOI: 10.1167/18.13.23 | https://doi.org/10.1167/18.13.23
+  - Why relevant: 7T retinotopy和pRF分析的重要资源文献，可支撑V1/V2/V4 retinotopic mapping、foveal/foveolar定位和视觉假体布局设计。
+- **Hierarchical Representation for Chromatic Processing across Macaque V1, V2, and V4** (2020)
+  - Authors/Venue: Liu, Ye; Li, Ming; Zhang, Xian; Lu, Yiliang; Gong, Hongliang; Yin, Jiapeng; Chen, Zheyuan; Qian, Liling; Yang, Yupeng; Andolina, Ian Max; Shipp, Stewart; Mcloughlin, Niall; Tang, Shiming; Wang, Wei; Neuron DOI: 10.1016/j.neuron.2020.07.037 | https://linkinghub.elsevier.com/retrieve/pii/S089662732030581X
+  - Why relevant: 猕猴V1/V2/V4颜色表征层级，是你准备做V4颜色表征时的核心文献。
+- **Stability and Robustness of Stimulus Feature Representation in Mouse V1** (2021)
+  - Authors/Venue: Jeon, Brian B.;  | https://www.proquest.com/docview/2586980710/abstract/813447F2C88146F2PQ/56
+  - Why relevant: 小鼠V1刺激特征表征稳定性，适合理解基础编码模型和跨天稳定性问题。
+- **A theory of cortical map formation in the visual brain** (2022)
+  - Authors/Venue: Najafian, Sohrab; Koch, Erin; Teh, Kai Lun; Jin, Jianzhong; Rahimi-Nasrabadi, Hamed; Zaidi, Qasim; Kremkow, Jens; Alonso, Jose-Manuel; Nature Communications DOI: 10.1038/s41467-022-29433-y | https://www.nature.com/articles/s41467-022-29433-y
+  - Why relevant: 视觉皮层图谱形成理论，适合理解视网膜拓扑、方向图、眼优势柱等组织原则。
+- **Perceptual hue, lightness, and chroma are represented in a multidimensional functional anatomical map in macaque V1** (2022)
+  - Authors/Venue: Ming Li; Niansheng Ju; Rundong Jiang; Fang Liu; Hongfei Jiang; Stephen Macknik; Susana Martinez-Conde; Shiming Tang; Progress in Neurobiology DOI: 10.1016/j.pneurobio.2022.102251 | https://doi.org/10.1016/j.pneurobio.2022.102251
+  - Why relevant: 直接研究猕猴V1中hue、lightness、chroma的功能解剖图谱，是V4颜色课题前端输入表征的关键背景。
+- **How ‘visual’ is the visual cortex? The interactions between the visual cortex and other sensory, motivational and motor systems as enabling factors for visual perception** (2023)
+  - Authors/Venue: Pennartz, Cyriel M. A.; Oude Lohuis, Matthijs N.; Olcese, Umberto; Philosophical Transactions of the Royal Society B: Biological Sciences DOI: 10.1098/rstb.2022.0336 | https://royalsocietypublishing.org/doi/10.1098/rstb.2022.0336
+  - Why relevant: 强调视觉皮层并非孤立视觉模块，而与动机、运动和多感觉系统共同支持知觉。
+
+## 05 计算建模与机器学习：解码、仿真、闭环刺激优化
+
+- **AI与医学课件4 - 图像处理方法和计算机视觉** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Decoding speech from spike-based neural population recordings in secondary auditory cortex of non-human primates** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Deep Learning-Based Control of Electrically Evoked Activity in Human Visual Cortex** ()
+  - Authors/Venue: Moure, Pehuen; Granley, Jacob; Grani, Fabrizio; Soo, Leili; Lozano, Antonio; Lopez-Peco, Rocio; Villamarin-Ortiz, Adrian; Soto-Sanchez, Cristina; Liu, Shih-Chii; Beyeler, Michael; Fernandez, Eduardo;  DOI: 10.1101/2025.09.24.678361
+  - Why relevant: 用深度学习控制人类视觉皮层电诱发活动，是你们考虑AI辅助刺激生成时最接近的文献之一。
+- **MATLAB 6.X 图形编程与图像处理 陈杨等编** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Neuroscience and deep learning review** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Optimization of neuroprosthetic vision via end-to-end deep reinforcement learning** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **The Voxelwise Modeling framework: a tutorial introduction to fitting encoding models to fMRI data** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **pcbi.1000651** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Learning Spatiotemporal Features with 3D Convolutional Networks** (2015)
+  - Authors/Venue: Du Tran; Lubomir Bourdev; Rob Fergus; Lorenzo Torresani; Manohar Paluri; ICCV DOI: 10.1109/ICCV.2015.510 | https://arxiv.org/abs/1412.0767
+  - Why relevant: 3D CNN时空特征学习经典文献，可为旋转物体、动态形状、运动方向刺激和视频神经解码提供模型背景。
+- **Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks** (2017)
+  - Authors/Venue: Chelsea Finn; Pieter Abbeel; Sergey Levine; ICML / arXiv | https://arxiv.org/abs/1703.03400
+  - Why relevant: 元学习经典方法，适合放入AI辅助光刺激生成、少样本适应和跨动物/跨会话模型迁移的方法储备。
+- **Neurolight alpha: Interfacing computational neural models for stimulus modulation in cortical visual neuroprostheses** (2019)
+  - Authors/Venue: Lozano, Antonio; Suárez, Juan Sebastián; Soto-Sánchez, Cristina; Garrigós, Javier; Martínez, Jose-Javier; Ferrández Vicente, José Manuel; Fernández-Jover, Eduardo; International work-conference on the interplay between natural and artificial computation
+  - Why relevant: 神经模型与视觉假体刺激调制的接口，适合放在计算闭环和刺激生成方案里。
+- **Systematic Integration of Structural and Functional Data into Multi-scale Models of Mouse Primary Visual Cortex** (2020)
+  - Authors/Venue: Yazan N. Billeh; Binghuang Cai; S. L. Gratiy; Kael Dai; R. Iyer; Nathan W. Gouwens; Reza Abbasi-Asl; X. Jia; Joshua H. Siegle; Shawn Olsen; Christof Koch; Stefan Mihalas; Anton Arkhipov; Neuron DOI: 10.1016/j.neuron.2020.01.040 | https://doi.org/10.1016/j.neuron.2020.01.040
+  - Why relevant: 将结构、细胞类型和功能数据整合为小鼠V1多尺度模型，是构建皮层网络仿真和解释刺激传播的关键计算背景。
+- **Evolving the olfactory system with machine learning** (2021)
+  - Authors/Venue: Peter Y. Wang; Yi Sun; Richard Axel; L. F. Abbott; Guangyu Robert Yang; Neuron DOI: 10.1016/j.neuron.2021.09.010 | https://doi.org/10.1016/j.neuron.2021.09.010
+  - Why relevant: 虽然是嗅觉系统，但展示了任务优化神经网络可自发形成类似生物回路的结构，可作为AI解释感觉系统结构的类比文献。
+- **Guest Editorial: Advanced Machine-Learning Methods for Brain-Machine Interfacing or Brain-Computer Interfacing** (2021)
+  - Authors/Venue: Xia, Kaijian; Jiang, Yizhang; Zhang, Yudong; Si, Wen; IEEE/ACM Transactions on Computational Biology and Bioinformatics DOI: 10.1109/TCBB.2021.3078145 | https://ieeexplore.ieee.org/document/9563008
+  - Why relevant: 机器学习用于BMI/BCI的专题导言，适合快速了解方法版图。
+- **A data-based large-scale model for primary visual cortex enables brain-like robust and versatile visual processing** (2022)
+  - Authors/Venue: Guozhang Chen; Franz Scherr; Wolfgang Maass; Science Advances DOI: 10.1126/sciadv.abq7592 | https://doi.org/10.1126/sciadv.abq7592
+  - Why relevant: 基于V1大规模生物模型完成多种视觉任务，适合连接神经网络仿真、L5 readout和行为解码。
+- **Data augmentation for Convolutional LSTM based brain computer interface system基于卷积 LSTM 的脑机接口系统数据增强** (2022)
+  - Authors/Venue: Takahashi, Kahoko; Sun, Zhe; Solé-Casals, Jordi; Cichocki, Andrzej; Phan, Anh Huy; Zhao, Qibin; Zhao, Hui-Hai; Deng, Shangkun; Micheletto, Ruggero; Applied Soft Computing DOI: 10.1016/j.asoc.2022.108811 | https://www.sciencedirect.com/science/article/pii/S1568494622002204
+  - Why relevant: BCI数据增强与时序模型方法，适合补充机器学习方法论，但和视觉皮层机制距离稍远。
+- **Neural Decoding for Intracortical Brain–Computer Interfaces** (2023)
+  - Authors/Venue: Dong, Yuanrui; Wang, Shirong; Huang, Qiang; Berg, Rune W.; Li, Guanghui; He, Jiping; Cyborg and Bionic Systems DOI: 10.34133/cbsystems.0044 | https://spj.science.org/doi/10.34133/cbsystems.0044
+  - Why relevant: 侵入式BCI神经解码综述，适合整理“从V2/V4活动预测行为”的方法框架。
+- **V1T: large-scale mouse V1 response prediction using a Vision Transformer** (2023)
+  - Authors/Venue: Bryan M. Li; Isabel M. Cornacchia; Nathalie L. Rochefort; Arno Onken; Transactions on Machine Learning Research | https://openreview.net/forum?id=qHZs2p4ZD4
+  - Why relevant: 用Vision Transformer预测小鼠V1自然视觉反应，适合作为视觉皮层encoding model和AI预测神经活动的关键方法文献。
+- **Review of deep representation learning techniques for brain–computer interfaces** (2024)
+  - Authors/Venue: Guetschel, Pierre; Ahmadi, Sara; Tangermann, Michael; Journal of Neural Engineering DOI: 10.1088/1741-2552/ad8962 | https://dx.doi.org/10.1088/1741-2552/ad8962
+  - Why relevant: 深度表征学习在BCI中的综述，可作为解码模型、特征学习和端到端建模的入口。
+- **Towards biologically plausible phosphene simulation for the differentiable optimization of visual cortical prostheses** (2024)
+  - Authors/Venue: Van Der Grinten, Maureen; De Ruyter Van Steveninck, Jaap; Lozano, Antonio; Pijnacker, Laura; Rueckauer, Bodo; Roelfsema, Pieter; Van Gerven, Marcel; Van Wezel, Richard; Güçlü, Umut; Güçlütürk, Yağmur; eLife DOI: 10.7554/eLife.85812 | https://elifesciences.org/articles/85812
+  - Why relevant: 把磷光点仿真做成可微优化问题，直接启发“AI生成/优化视觉皮层刺激图案”。
+
+## 06 BCI与神经技术综述：技术路线、接口材料、领域趋势
+
+- **Electrical stimulation of neural tissue to evoke behavioral responses** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **The Neurophysiological Representation of Imagined Somatosensory Percepts in Human Cortex** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **The Neurophysiological Representation of Imagined Somatosensory Percepts in Human Cortex (1)** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **neural activity recording 1** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **neural activity recording 2** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **基于运动想象的脑电信号处理研究综述** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **脑机接口技术的神经康复与新型应用** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **脑电信号情绪识别研究综述** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Mind Reading and Writing: The Future of Neurotechnology** (2018)
+  - Authors/Venue: Roelfsema, Pieter R.; Denys, Damiaan; Klink, P. Christiaan; Trends in Cognitive Sciences DOI: 10.1016/j.tics.2018.04.001 | https://linkinghub.elsevier.com/retrieve/pii/S1364661318300925
+  - Why relevant: 读脑与写脑的神经技术框架，适合概念性引入BCI的双向接口思路。
+- **Flexible brain–computer interfaces** (2023)
+  - Authors/Venue: Tang, Xin; Shen, Hao; Zhao, Siyuan; Li, Na; Liu, Jia; Nature Electronics DOI: 10.1038/s41928-022-00913-9 | https://www.nature.com/articles/s41928-022-00913-9
+  - Why relevant: 柔性BCI综述，适合理解器件材料、长期稳定性和脑组织兼容性。
+- **The year of brain–computer interfaces** (2023)
+  - Authors/Venue: ; Nature Electronics DOI: 10.1038/s41928-023-01041-8 | https://www.nature.com/articles/s41928-023-01041-8
+  - Why relevant: BCI年度趋势短文，适合把领域热度和技术进展放进引言。
+- **The convergence of neuromodulation and brain–computer interfaces** (2024)
+  - Authors/Venue: Herron, Jeffrey; Kremen, Vaclav; Simeral, John D.; Dawes, Heather; Worrell, Gregory A.; Starr, Philip A.; Denison, Timothy; Borton, David; Nature Reviews Bioengineering DOI: 10.1038/s44222-024-00187-0 | https://www.nature.com/articles/s44222-024-00187-0
+  - Why relevant: 神经调控与BCI融合综述，可支撑“刺激既是干预也是接口”的论述。
+
+## 07 基础视觉神经科学与参考书：眼动、丘脑皮层、经典背景
+
+- **Eye, Brain, and Vision** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **Look and see: how the brain moves your eyes about** ()
+  - Authors/Venue: Schiller, Peter H; Tehovnik, Edward J;  DOI: 10.1167/1.3.258
+  - Why relevant: 视觉与眼动基础背景，可帮助理解刺激诱发眼动/行为反应。
+- **Wiley-IS&T Series in Imaging Science and Technology** ()
+  - Authors/Venue: Kriss, Michael A; MacDonald, Lindsay W; Hunt, R W G; Fairchild, Mark D; Ohta, Noburu; Robertson, Alan R; Ebner, Marc; Morovicˇ, Jan; Huang, Fay; Klette, Reinhard; Scheibe, Karsten; Giorgianni, Edward J; Madden, Thomas E; Schelkens, Peter; Skodras, Athanassios; Ebrahimi, Touradj; 
+  - Why relevant: 成像科学技术系列资料，更偏方法和背景参考。
+- **Development and Organization of Ocular Dominance Bands in Primary Visual Cortex of the Sable Ferret** (1999)
+  - Authors/Venue: E. S. Ruthazer; G. E. Baker; M. P. Stryker; Journal of Comparative Neurology | https://ruthazerlab.mcgill.ca/publications/Ruthazer.Stryker.CN99.pdf
+  - Why relevant: 视觉皮层发育和眼优势带形成经典背景，可为你之前讨论的发育/可塑性脉络提供参考。
+- **Brain and visual perception: the story of a 25-year collaboration** (2005)
+  - Authors/Venue: Hubel, David H.; Wiesel, Torsten N.; 
+  - Why relevant: 经典视觉感知研究背景书/资料，适合做历史脉络阅读。
+- **The Reentry Hypothesis: The Putative Interaction of the Frontal Eye Field, Ventrolateral Prefrontal Cortex, and Areas V4, IT for Attention and Eye Movement** (2005)
+  - Authors/Venue: Fred H. Hamker; Cerebral Cortex
+  - Why relevant: 注意、眼动、FEF-V4/IT交互的理论背景，可用于解释视觉任务中眼动/注意对V4活动和行为的影响。
+- **Bayesian Nonparametric Models** (2010/2011)
+  - Authors/Venue: Peter Orbanz; Yee Whye Teh; Encyclopedia of Machine Learning / tutorial chapter | https://www.stats.ox.ac.uk/~teh/research/npbayes/OrbTeh2010a.pdf
+  - Why relevant: 贝叶斯非参数方法参考资料，适合作为聚类、隐变量模型、文献主题建模和神经群体状态建模的统计背景。
+- **Matrix Calculus: Derivation and Simple Application** (2012)
+  - Authors/Venue: Hu Pili; technical note
+  - Why relevant: 矩阵求导参考资料，适合支撑回归、PCA、PLS、神经解码和优化模型推导。
+
+## 08 本地散落文献：待确认题名/相关性
+
+- **2016-5-08** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **jmir-2019-10-e16194** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **jphysiol00654-0291** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **nihms-399986** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
+- **zns1520** ()
+  - Authors/Venue: ; 
+  - Why relevant: 从本地散落PDF纳入；题名主要来自文件名，建议后续核对论文元数据。
