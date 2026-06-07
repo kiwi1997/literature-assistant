@@ -19,6 +19,7 @@ $CoreFiles = @(
     "research_assistant_plus.py",
     "research_assistant_web.py",
     "start_research_assistant.bat",
+    "start_research_assistant_with_zotero.bat",
     "requirements.txt",
     "README.md",
     "ResearchAssistant_PersonDiscovery_使用说明.md",

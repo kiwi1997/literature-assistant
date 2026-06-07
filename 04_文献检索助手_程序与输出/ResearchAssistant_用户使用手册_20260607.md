@@ -26,6 +26,20 @@ http://127.0.0.1:8765
 
 这个脚本会自动把扫描根目录设为整个仓库，也就是 `5组会文献阅读` 文件夹。
 
+如果要同时检索 Zotero 里的 PDF，双击：
+
+```text
+04_文献检索助手_程序与输出\start_research_assistant_with_zotero.bat
+```
+
+这个脚本会额外扫描：
+
+```text
+C:\Users\wqh\Zotero\storage
+```
+
+注意：Zotero 里 PDF 很多时，第一次搜索会慢一些。你的当前 Zotero storage 中大约有 900 多个 PDF。
+
 ## 2. 命令行启动
 
 如果双击没有反应，可以用 PowerShell：
@@ -51,6 +65,12 @@ py .\research_assistant_web.py --root ".." --out ".\literature_assistant_web_out
 
 ```text
 http://127.0.0.1:8877
+```
+
+如果命令行也要同时扫描 Zotero PDF：
+
+```powershell
+py .\research_assistant_web.py --root ".." --extra-root "C:\Users\wqh\Zotero\storage" --out ".\literature_assistant_web_output" --port 8765
 ```
 
 ## 3. 扫描另一台电脑上的科研数据

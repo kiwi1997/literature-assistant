@@ -364,7 +364,7 @@ def json_response(handler: BaseHTTPRequestHandler, status: int, payload: dict[st
     handler.wfile.write(body)
 
 
-def make_handler(root: Path, out_dir: Path):
+def make_handler(root: Path, out_dir: Path, extra_roots: list[Path] | None = None):
     class Handler(BaseHTTPRequestHandler):
         def log_message(self, fmt: str, *args: Any) -> None:
             print(fmt % args)
@@ -400,6 +400,7 @@ def make_handler(root: Path, out_dir: Path):
                     source_limit=2,
                     title_enrich_limit=1,
                     make_ppt=make_ppt,
+                    extra_roots=extra_roots or [],
                 )
                 files = {
                     "markdown": str(out_dir / "person_discovery_plus.md"),
@@ -412,6 +413,8 @@ def make_handler(root: Path, out_dir: Path):
                     200,
                     {
                         "query": result["query"],
+                        "root": result["root"],
+                        "extra_roots": result.get("extra_roots", []),
                         "document_count": result["document_count"],
                         "online": result["online"],
                         "people": result["people"],
@@ -439,17 +442,21 @@ def find_port(start: int) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Research Assistant web frontend")
     parser.add_argument("--root", default=".", help="folder to scan")
+    parser.add_argument("--extra-root", action="append", default=[], help="additional folder to scan")
     parser.add_argument("--out", default="literature_assistant_web_output", help="output folder")
     parser.add_argument("--port", type=int, default=8765)
     args = parser.parse_args()
 
     root = Path(args.root).resolve()
+    extra_roots = [Path(path).resolve() for path in args.extra_root]
     out_dir = Path(args.out).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
     port = find_port(args.port)
-    server = ThreadingHTTPServer(("127.0.0.1", port), make_handler(root, out_dir))
+    server = ThreadingHTTPServer(("127.0.0.1", port), make_handler(root, out_dir, extra_roots))
     print(f"Research Assistant web UI: http://127.0.0.1:{port}", flush=True)
     print(f"Root: {root}", flush=True)
+    for extra_root in extra_roots:
+        print(f"Extra root: {extra_root}", flush=True)
     print(f"Output: {out_dir}", flush=True)
     server.serve_forever()
     return 0

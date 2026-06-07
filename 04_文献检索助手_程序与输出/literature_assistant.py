@@ -732,6 +732,13 @@ def load_documents(root: Path) -> list[Document]:
     return docs
 
 
+def relative_label(path: Path, root: Path) -> str:
+    try:
+        return str(path.relative_to(root))
+    except ValueError:
+        return str(path)
+
+
 def analyze(docs: list[Document], root: Path) -> None:
     vectors = {}
     for doc in docs:
@@ -742,10 +749,10 @@ def analyze(docs: list[Document], root: Path) -> None:
         doc.keywords = top_keywords(tokens)
         doc.summary = summarize(doc.text, doc.keywords)
         doc.methods = detect_methods(doc.text)
-        vectors[str(doc.path.relative_to(root))] = vector(tokens)
+        vectors[relative_label(doc.path, root)] = vector(tokens)
 
     for doc in docs:
-        rel = str(doc.path.relative_to(root))
+        rel = relative_label(doc.path, root)
         sims = []
         for other_rel, other_vec in vectors.items():
             if other_rel == rel:
@@ -775,7 +782,7 @@ def write_outputs(docs: list[Document], root: Path, out_dir: Path) -> None:
     for doc in docs:
         payload.append(
             {
-                "path": str(doc.path.relative_to(root)),
+                "path": relative_label(doc.path, root),
                 "title": doc.title,
                 "kind": doc.kind,
                 "metadata": doc.metadata,
@@ -810,7 +817,7 @@ def write_outputs(docs: list[Document], root: Path, out_dir: Path) -> None:
     for category, items in sorted(by_category.items(), key=lambda item: (-len(item[1]), item[0])):
         lines.append(f"### {category}（{len(items)}）")
         for doc in items:
-            rel = doc.path.relative_to(root)
+            rel = relative_label(doc.path, root)
             lines.append(f"- `{rel}`：{doc.title}")
         lines.append("")
 
@@ -821,7 +828,7 @@ def write_outputs(docs: list[Document], root: Path, out_dir: Path) -> None:
         ]
     )
     for doc in docs:
-        rel = doc.path.relative_to(root)
+        rel = relative_label(doc.path, root)
         lines.append(f"### {doc.title}")
         lines.append(f"- 文件：`{rel}`")
         lines.append(f"- 类型：{doc.kind}")

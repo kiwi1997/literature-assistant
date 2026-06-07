@@ -22,6 +22,18 @@ Then open:
 http://127.0.0.1:8765
 ```
 
+To include Zotero PDFs on this computer:
+
+```powershell
+py .\research_assistant_web.py --root ".." --extra-root "C:\Users\wqh\Zotero\storage" --out ".\literature_assistant_web_output" --port 8765
+```
+
+Or double-click:
+
+```text
+04_文献检索助手_程序与输出\start_research_assistant_with_zotero.bat
+```
+
 The GitHub-friendly literature library is in:
 
 ```text

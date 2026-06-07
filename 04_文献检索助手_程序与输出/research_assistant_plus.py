@@ -706,10 +706,25 @@ def run_discovery(
     source_limit: int = 2,
     title_enrich_limit: int = 1,
     make_ppt: bool = False,
+    extra_roots: list[Path] | None = None,
 ) -> dict[str, Any]:
     root = root.resolve()
     out_dir = out_dir.resolve()
-    docs = local_engine.load_documents(root)
+    scan_roots = [root]
+    for extra_root in extra_roots or []:
+        resolved = extra_root.resolve()
+        if resolved.exists() and resolved not in scan_roots:
+            scan_roots.append(resolved)
+
+    docs = []
+    seen_paths = set()
+    for scan_root in scan_roots:
+        for doc in local_engine.load_documents(scan_root):
+            key = str(doc.path.resolve())
+            if key in seen_paths:
+                continue
+            seen_paths.add(key)
+            docs.append(doc)
     local_engine.analyze(docs, root)
     people, errors = discover_people(
         docs=docs,
@@ -722,6 +737,7 @@ def run_discovery(
     result = {
         "query": query,
         "root": str(root),
+        "extra_roots": [str(path) for path in scan_roots[1:]],
         "out_dir": str(out_dir),
         "document_count": len(docs),
         "online": online,
@@ -744,6 +760,7 @@ def run_discovery(
 def main() -> int:
     parser = argparse.ArgumentParser(description="Research Assistant Plus")
     parser.add_argument("--root", default=".", help="folder to scan")
+    parser.add_argument("--extra-root", action="append", default=[], help="additional folder to scan")
     parser.add_argument("--out", default="literature_assistant_output_plus", help="output folder")
     parser.add_argument("--query", "--person-query", dest="query", default="", help="research direction")
     parser.add_argument("--top-people", type=int, default=12)
@@ -762,6 +779,7 @@ def main() -> int:
         source_limit=args.source_limit,
         title_enrich_limit=args.title_limit,
         make_ppt=args.ppt,
+        extra_roots=[Path(path) for path in args.extra_root],
     )
     print(f"Scanned {result['document_count']} local files")
     print(f"Wrote {Path(result['out_dir']) / 'person_discovery_plus.md'}")
